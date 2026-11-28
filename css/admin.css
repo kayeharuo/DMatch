@@ -1,0 +1,326 @@
+/* =========================================================
+   D-Match — ADMIN PANEL STYLES (css/admin.css)
+   ========================================================= */
+
+.admin-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.admin-heading h1 { margin-bottom: 4px; }
+.login-card { max-width: 440px; margin: 48px auto; padding: 28px; }
+
+.admin-settings-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.admin-settings-card {
+  padding: 20px 22px;
+  height: 560px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.admin-settings-card h2 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+#hospitalForm { min-width: 0; padding-right: 4px; }
+#hospitalForm > .field { margin-bottom: 10px; }
+
+.settings-list {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.admin-settings-card > .settings-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding-right: 6px;
+}
+.settings-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--color-primary-lighter);
+  font-size: 0.85rem;
+}
+.settings-empty {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.settings-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.btn-icon {
+  border: none;
+  background: none;
+  color: var(--color-primary-dark);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+.btn-icon:hover { text-decoration: underline; }
+
+.settings-hospital-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex: 1;
+  min-height: 120px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding-right: 6px;
+}
+.settings-hospital {
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 12px;
+}
+.settings-hospital-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.settings-hospital .settings-list { margin-bottom: 10px; }
+
+.inline-form {
+  display: flex;
+  gap: 8px;
+}
+.inline-form input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1.5px solid var(--color-border);
+  font-size: 0.85rem;
+}
+.inline-form input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.admin-form-card {
+  padding: 24px;
+  position: sticky;
+  top: 90px;
+  max-height: calc(100vh - 112px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.admin-list-panel {
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding-right: 8px;
+}
+
+.schedule-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.schedule-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  min-width: 0;
+}
+
+.schedule-day-label {
+  width: 34px;
+  flex-shrink: 0;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.schedule-row input[type="time"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+.admin-form-actions .btn { flex: 1; }
+
+.admin-list-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  padding: 4px 0 12px;
+  background: var(--color-bg);
+}
+.admin-list-heading h2 { margin-bottom: 0; }
+
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-row {
+  padding: 16px 18px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.admin-row-main h4 {
+  margin: 0 0 2px;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--color-primary-dark);
+}
+
+.admin-row-meta {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+.admin-row-meta span::after {
+  content: "•";
+  margin: 0 8px;
+  color: var(--color-border);
+}
+.admin-row-meta span:last-child::after { content: ""; margin: 0; }
+
+.admin-row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .admin-settings-grid { grid-template-columns: 1fr; }
+  .admin-settings-card { height: auto; max-height: 560px; }
+  .admin-settings-card > .settings-list,
+  .settings-hospital-list { max-height: 280px; }
+  .admin-layout { grid-template-columns: 1fr; }
+  .admin-form-card,
+  .admin-list-panel { position: static; max-height: none; overflow: visible; padding-right: 0; }
+  .admin-list-heading { position: static; }
+  .admin-row { grid-template-columns: 1fr; }
+  .admin-row-actions { justify-content: flex-start; }
+}
+
+/* Vertical admin information architecture: specializations, hospitals, doctors. */
+.settings-section { margin-bottom: 28px; }
+.settings-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.settings-section-heading h2 { margin: 0; }
+
+.admin-list-search { margin-bottom: 12px; }
+.admin-list-search label { display: block; margin-bottom: 6px; font-size: 0.84rem; font-weight: 600; }
+.admin-list-search input { width: 100%; }
+.list-empty { padding: 18px; text-align: center; }
+.admin-settings-card.settings-section {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+}
+.admin-settings-card.settings-section > .settings-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-height: 250px;
+  min-height: 0;
+  overflow-y: auto;
+}
+.admin-settings-card.hospital-section {
+  display: flex;
+  flex-direction: column;
+  height: 560px;
+}
+.hospital-section > .settings-section-heading { flex-shrink: 0; }
+.hospital-settings-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.8fr) minmax(0, 1.2fr);
+  gap: 22px;
+  flex: 1;
+  min-height: 0;
+}
+.hospital-list-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.hospital-list-panel > .admin-list-search { flex-shrink: 0; }
+.settings-hospital { flex-shrink: 0; overflow-wrap: anywhere; }
+.hospital-settings-layout #hospitalForm,
+.hospital-settings-layout .settings-hospital-list {
+  grid-column: auto;
+  grid-row: auto;
+  min-height: 0;
+  overflow-y: auto;
+  margin: 0;
+}
+.doctors-section > .settings-section-heading { margin-bottom: 10px; }
+.doctors-section .admin-layout { margin-top: 0; }
+.schedule-rows:not(:empty) {
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-lighter);
+}
+
+@media (max-width: 900px) {
+  .admin-settings-card.settings-section > .settings-list { grid-template-columns: 1fr 1fr; }
+  .hospital-settings-layout { grid-template-columns: 1fr; flex: none; }
+  .admin-settings-card.hospital-section { height: auto; max-height: none; }
+  .hospital-settings-layout #hospitalForm { overflow: visible; }
+  .hospital-settings-layout .settings-hospital-list { flex: none; height: 300px; max-height: 300px; }
+}
+
+@media (max-width: 560px) {
+  .settings-section-heading { display: block; }
+  .admin-settings-card.settings-section > .settings-list { grid-template-columns: 1fr; }
+}

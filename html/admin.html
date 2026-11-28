@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>D-Match Administration</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/admin.css">
+</head><body class="admin-body">
+  <header class="site-header"><nav class="nav"><a href="admin.html" class="brand"><img src="../assets/logo.svg" alt="D-Match logo"><span class="brand-name">D-Match Admin</span></a><button id="signOutBtn" class="btn btn-outline btn-sm" hidden>Sign out</button></nav></header>
+  <main class="section-tight"><div class="container"><div id="appMessage" class="app-message" hidden></div>
+    <section id="loginPanel" class="card login-card"><span class="eyebrow">Restricted area</span><h1>Administrator sign in</h1>
+      <form id="loginForm"><div class="field"><label for="adminEmail">Email</label><input id="adminEmail" type="email" required autocomplete="username"></div><div class="field"><label for="adminPassword">Password</label><input id="adminPassword" type="password" required autocomplete="current-password"></div><button class="btn btn-primary btn-block">Sign in</button></form>
+    </section>
+    <div id="adminApp" hidden>
+      <div class="admin-heading"><div><span class="eyebrow">Directory management</span><h1>Doctors and Cebu hospitals</h1></div></div>
+
+      <section class="card admin-settings-card settings-section"><div class="settings-section-heading"><h2>Specializations</h2><span class="text-muted">Add, rename, or remove specialties.</span></div>
+        <ul id="specList" class="settings-list"></ul><form id="specForm" class="inline-form"><input id="newSpec" placeholder="e.g. Pulmonology" required><button class="btn btn-outline btn-sm">Add specialization</button></form>
+      </section>
+
+      <section class="card admin-settings-card settings-section hospital-section"><div class="settings-section-heading"><h2>Hospitals</h2><span class="text-muted">Cebu facilities and their mapped locations.</span></div>
+        <div class="hospital-settings-layout"><form id="hospitalForm"><input id="hospitalId" type="hidden">
+          <div class="field-row"><div class="field"><label for="hospitalName">Hospital name</label><input id="hospitalName" required></div><div class="field"><label for="hospitalPhone">Phone</label><input id="hospitalPhone" required></div></div>
+          <div class="field"><label for="hospitalAddress">Address</label><input id="hospitalAddress" required placeholder="Enter address"></div>
+          <div class="field-row"><div class="field"><label for="hospitalBarangay">Barangay</label><input id="hospitalBarangay" readonly></div><div class="field"><label for="hospitalCity">City</label><input id="hospitalCity" readonly></div></div>
+          <input id="hospitalProvince" type="hidden"><input id="hospitalLatitude" type="hidden"><input id="hospitalLongitude" type="hidden">
+          <div class="admin-form-actions"><button class="btn btn-primary" id="hospitalSubmitBtn">Add hospital</button><button type="button" class="btn btn-outline" id="cancelHospitalEditBtn" hidden>Cancel</button></div>
+        </form><div class="hospital-list-panel"><div class="admin-list-search"><label for="hospitalListSearch">Search hospitals</label><input type="search" id="hospitalListSearch" placeholder="Search by hospital name or address" autocomplete="off"></div><div id="hospitalList" class="settings-hospital-list"></div></div></div>
+      </section>
+
+      <section class="settings-section doctors-section"><div class="settings-section-heading"><h2>Doctors</h2><span class="text-muted" id="adminCount"></span></div>
+        <div class="admin-layout"><section class="card admin-form-card"><h3 id="formTitle">Add a doctor</h3><form id="doctorForm"><input type="hidden" id="doctorId">
+          <div class="field"><label for="name">Full name</label><input id="name" placeholder="Dr. Juan Dela Cruz" required></div>
+          <div class="field-row"><div class="field"><label for="specialization">Specialization</label><select id="specialization" required></select></div><div class="field"><label for="yearsExperience">Years of experience</label><input id="yearsExperience" type="number" min="0" required></div></div>
+          <div class="field"><label for="hospital">Hospital</label><select id="hospital" required></select></div><div class="field"><label for="roomFloor">Floor / room</label><input id="roomFloor" required></div>
+          <div class="field-row"><div class="field"><label for="fee">Consultation fee (₱)</label><input id="fee" type="number" min="0" step="50" required></div><div class="field"><label for="contact">Contact number</label><input id="contact" required></div></div>
+          <div class="field"><label>Available days and clinic hours</label><div class="checkbox-group" id="daysGroup"></div><span class="hint">Select a day to show its start and end time.</span><div id="scheduleRows" class="schedule-rows"></div><span class="form-error" id="daysError">Select at least one complete schedule.</span></div>
+          <div class="field"><label for="bio">Conditions treated / description</label><textarea id="bio" required></textarea></div>
+          <div class="admin-form-actions"><button class="btn btn-primary" id="submitBtn">Add doctor</button><button type="button" class="btn btn-outline" id="cancelEditBtn" hidden>Cancel</button></div>
+        </form></section>
+        <section class="admin-list-panel"><div class="admin-list-heading"><h3>Current doctors</h3></div><div class="admin-list-search"><label for="adminDoctorSearch">Search doctors</label><input type="search" id="adminDoctorSearch" placeholder="Search by doctor name, specialty, or hospital" autocomplete="off"></div><div id="adminList" class="admin-list"></div></section></div>
+      </section>
+    </div>
+  </div></main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.84.0/dist/umd/supabase.min.js"></script><script src="../js/config.js"></script><script src="../js/data.js"></script><script src="../js/maps.js"></script><script src="../js/main.js"></script><script src="../js/admin.js"></script>
+</body></html>

@@ -1,0 +1,17 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dMatchLogoTitle">
+  <title id="dMatchLogoTitle">D-Match logo</title>
+  <circle cx="80" cy="80" r="78" fill="#0B4A36"/>
+  <circle cx="80" cy="80" r="78" fill="none" stroke="#3F9169" stroke-width="2" opacity="0.5"/>
+
+  <!-- Letter D built from a thick stroke arc -->
+  <path d="M52 40 H80 C104 40 122 58 122 80 C122 102 104 120 80 120 H52 Z"
+        fill="none" stroke="#F4F9F6" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Pulse / vital line running through the D, representing care -->
+  <polyline points="40,80 58,80 66,62 76,98 86,70 94,80 122,80"
+            fill="none" stroke="#7BC29A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small match/search ring anchoring the bottom right, representing "finding" a doctor -->
+  <circle cx="108" cy="104" r="10" fill="none" stroke="#F4F9F6" stroke-width="5"/>
+  <line x1="115" y1="111" x2="124" y2="120" stroke="#F4F9F6" stroke-width="5" stroke-linecap="round"/>
+</svg>

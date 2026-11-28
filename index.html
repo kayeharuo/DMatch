@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D-Match — Find the right doctor for you</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/home.css">
+</head><body>
+  <header class="site-header"><nav class="nav">
+    <a href="index.html" class="brand"><img src="assets/logo.svg" alt="D-Match logo"><span class="brand-name">D-Match</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="html/find-doctor.html">Find a Doctor</a></li></ul>
+  </nav></header>
+  <main>
+    <section class="hero section"><div class="container hero-grid">
+      <div class="hero-copy"><span class="eyebrow">Doctor matching, made simple</span><h1>Stop guessing which doctor to book.</h1>
+        <p class="hero-lede">D-Match ranks Cebu doctors using your symptoms, age, budget, schedule, and distance—so you spend less time searching and more time getting care.</p>
+        <div class="hero-actions"><a href="html/find-doctor.html" class="btn btn-primary">Find a doctor</a></div></div>
+      <div class="hero-visual" aria-hidden="true"><div class="match-diagram">
+        <div class="criteria-stack"><div class="criteria-chip">Symptoms</div><div class="criteria-chip">Budget</div><div class="criteria-chip">Schedule</div><div class="criteria-chip">Distance</div></div>
+        <svg class="match-lines" viewBox="0 0 120 160" width="120" height="160"><path d="M0 20c50 0 50 60 110 60M0 58c50 0 50 22 110 22M0 96c50 0 50-16 110-16M0 134c50 0 50-54 110-54" fill="none" stroke="#3F9169" stroke-width="2"/></svg>
+        <div class="matched-card"><div class="matched-avatar">DR</div><div><strong>Best match</strong><span>found for you</span></div></div>
+      </div></div>
+    </div></section>
+    <section class="section-tight stats-section"><div class="container"><div id="appMessage" class="app-message" hidden></div><div class="stats-grid" id="statsGrid"><div class="stat"><span class="stat-label">Loading live directory…</span></div></div></div></section>
+    <section class="section"><div class="container"><h2 class="text-center">How D-Match works</h2><div class="steps-grid">
+      <div class="step-card card"><span class="step-number">1</span><h3>Tell us about the patient</h3><p class="text-muted">Enter age and a Cebu location, then describe the health concern and preferences.</p></div>
+      <div class="step-card card"><span class="step-number">2</span><h3>Get ranked matches</h3><p class="text-muted">A transparent score considers symptom relevance, budget, availability, experience, and distance.</p></div>
+      <div class="step-card card"><span class="step-number">3</span><h3>Contact the clinic</h3><p class="text-muted">Compare fees, schedules, location, and contact details before calling.</p></div>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><span>&copy; <span id="year"></span> D-Match. Cebu doctor matching for educational purposes.</span><span class="text-muted">Not for medical emergencies.</span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.84.0/dist/umd/supabase.min.js"></script><script src="js/config.js"></script><script src="js/data.js"></script><script src="js/main.js"></script><script src="js/home.js"></script>
+</body></html>
